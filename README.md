@@ -1,6 +1,8 @@
 # Retinal Disease Classification via XAI
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/alisjos18/Retinal-Disease-Classification-XAI/blob/20250712-Retinal-Disease-After.ipynb)
+<a target="_blank" href="https://colab.research.google.com/github/alisjos18/Retinal-Disease-Classification-XAI">
+  <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"/>
+</a>
 
 ## Project Overview
 This project uses Deep Learning to detect retinal diseases from OCT/Fundus images. 
